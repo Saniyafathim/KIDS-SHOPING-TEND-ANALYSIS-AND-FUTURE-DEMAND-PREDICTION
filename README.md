@@ -166,7 +166,7 @@ jupyter
 
 **Your Name**
 
-GitHub: [Your GitHub Profile](https://github.com/your-username)
+GitHub: [ SANIYA FATHIMA ](https://github.com/your-username)
 
 ## 📜 License
 
